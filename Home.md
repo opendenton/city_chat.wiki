@@ -4,5 +4,6 @@ Like to know more?
 
 ---
 
-- Question and answer lifecycle
+- [Question and answer flow](https://github.com/OpenDenton/city_chat/wiki/User-flow)
 - Base Case scenario
+- - Find your city council person
